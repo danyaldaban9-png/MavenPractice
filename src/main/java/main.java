@@ -1,6 +1,7 @@
 
 public class main {
     public static void main(String[] args) {
+        // Practicing Git changes
         System.out.println("Maven is working, bro!");
     }
 }

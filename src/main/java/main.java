@@ -2,7 +2,7 @@
 public class main {
     public static void main(String[] args) {
         // Practicing Git changes
-        // Practicing git pull from GitHub
+        // My first change on feature-practice
         System.out.println("Maven is working, bro!");
     }
 }
